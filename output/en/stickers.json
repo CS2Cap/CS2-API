@@ -409481,7 +409481,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/fut_png.png",
   "original": {
@@ -409520,7 +409525,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/fut_foil_png.png",
   "original": {
@@ -409559,7 +409569,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/fut_holo_png.png",
   "original": {
@@ -409598,7 +409613,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/fut_gold_png.png",
   "original": {
@@ -412101,7 +412121,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/sinn_png.png",
   "original": {
@@ -412140,7 +412165,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/sinn_foil_png.png",
   "original": {
@@ -412179,7 +412209,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/sinn_holo_png.png",
   "original": {
@@ -412218,7 +412253,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/sinn_gold_png.png",
   "original": {
@@ -412785,7 +412825,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/gaim_png.png",
   "original": {
@@ -412824,7 +412869,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/gaim_foil_png.png",
   "original": {
@@ -412863,7 +412913,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/gaim_holo_png.png",
   "original": {
@@ -412902,7 +412957,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/gaim_gold_png.png",
   "original": {
@@ -413293,7 +413353,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/thun_png.png",
   "original": {
@@ -413332,7 +413397,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/thun_foil_png.png",
   "original": {
@@ -413371,7 +413441,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/thun_holo_png.png",
   "original": {
@@ -413410,7 +413485,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/thun_gold_png.png",
   "original": {
@@ -421781,7 +421861,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -421826,7 +421911,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -421871,7 +421961,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -421916,7 +422011,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -421961,7 +422061,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1012530125,
    "name": "lauNX",
@@ -422006,7 +422111,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1012530125,
    "name": "lauNX",
@@ -422051,7 +422161,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1012530125,
    "name": "lauNX",
@@ -422096,7 +422211,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1012530125,
    "name": "lauNX",
@@ -422141,7 +422261,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -422186,7 +422311,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -422231,7 +422361,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -422276,7 +422411,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -422321,7 +422461,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -422366,7 +422511,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -422411,7 +422561,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -422456,7 +422611,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -422501,7 +422661,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -422546,7 +422711,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -422591,7 +422761,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -422636,7 +422811,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -436681,7 +436861,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 73173022,
    "name": "beastik",
@@ -436726,7 +436911,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 73173022,
    "name": "beastik",
@@ -436771,7 +436961,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 73173022,
    "name": "beastik",
@@ -436816,7 +437011,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 73173022,
    "name": "beastik",
@@ -436861,7 +437061,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 209294569,
    "name": "SHOCK",
@@ -436906,7 +437111,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 209294569,
    "name": "SHOCK",
@@ -436951,7 +437161,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 209294569,
    "name": "SHOCK",
@@ -436996,7 +437211,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 209294569,
    "name": "SHOCK",
@@ -437041,7 +437261,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 389955370,
    "name": "MoDo",
@@ -437086,7 +437311,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 389955370,
    "name": "MoDo",
@@ -437131,7 +437361,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 389955370,
    "name": "MoDo",
@@ -437176,7 +437411,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 389955370,
    "name": "MoDo",
@@ -437221,7 +437461,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 292476348,
    "name": "kisserek",
@@ -437266,7 +437511,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 292476348,
    "name": "kisserek",
@@ -437311,7 +437561,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 292476348,
    "name": "kisserek",
@@ -437356,7 +437611,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 292476348,
    "name": "kisserek",
@@ -437401,7 +437661,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 344171388,
    "name": "stressarN",
@@ -437446,7 +437711,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 344171388,
    "name": "stressarN",
@@ -437491,7 +437761,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 344171388,
    "name": "stressarN",
@@ -437536,7 +437811,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 344171388,
    "name": "stressarN",
@@ -440581,7 +440861,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 57761535,
    "name": "HEN1",
@@ -440626,7 +440911,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 57761535,
    "name": "HEN1",
@@ -440671,7 +440961,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 57761535,
    "name": "HEN1",
@@ -440716,7 +441011,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 57761535,
    "name": "HEN1",
@@ -440761,7 +441061,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 22765766,
    "name": "felps",
@@ -440806,7 +441111,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 22765766,
    "name": "felps",
@@ -440851,7 +441161,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 22765766,
    "name": "felps",
@@ -440896,7 +441211,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 22765766,
    "name": "felps",
@@ -440941,7 +441261,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 76618432,
    "name": "NEKiZ",
@@ -440986,7 +441311,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 76618432,
    "name": "NEKiZ",
@@ -441031,7 +441361,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 76618432,
    "name": "NEKiZ",
@@ -441076,7 +441411,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 76618432,
    "name": "NEKiZ",
@@ -441121,7 +441461,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 46114258,
    "name": "luken",
@@ -441166,7 +441511,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 46114258,
    "name": "luken",
@@ -441211,7 +441561,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 46114258,
    "name": "luken",
@@ -441256,7 +441611,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 46114258,
    "name": "luken",
@@ -441301,7 +441661,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 94554756,
    "name": "JOTA",
@@ -441346,7 +441711,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 94554756,
    "name": "JOTA",
@@ -441391,7 +441761,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 94554756,
    "name": "JOTA",
@@ -441436,7 +441811,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 94554756,
    "name": "JOTA",
@@ -443481,7 +443861,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 101535513,
    "name": "dexter",
@@ -443526,7 +443911,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 101535513,
    "name": "dexter",
@@ -443571,7 +443961,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 101535513,
    "name": "dexter",
@@ -443616,7 +444011,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 101535513,
    "name": "dexter",
@@ -443661,7 +444061,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 112055988,
    "name": "Liazz",
@@ -443706,7 +444111,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 112055988,
    "name": "Liazz",
@@ -443751,7 +444161,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 112055988,
    "name": "Liazz",
@@ -443796,7 +444211,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 112055988,
    "name": "Liazz",
@@ -443841,7 +444261,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 138080982,
    "name": "aliStair",
@@ -443886,7 +444311,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 138080982,
    "name": "aliStair",
@@ -443931,7 +444361,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 138080982,
    "name": "aliStair",
@@ -443976,7 +444411,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 138080982,
    "name": "aliStair",
@@ -444021,7 +444461,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -444066,7 +444511,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -444111,7 +444561,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -444156,7 +444611,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -444201,7 +444661,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 203514302,
    "name": "TjP",
@@ -444246,7 +444711,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 203514302,
    "name": "TjP",
@@ -444291,7 +444761,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 203514302,
    "name": "TjP",
@@ -444336,7 +444811,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 203514302,
    "name": "TjP",
@@ -448708,7 +449188,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/fut_ranking_foil_png.png",
   "original": {
@@ -448747,7 +449232,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/fut_ranking_holo_png.png",
   "original": {
@@ -448786,7 +449276,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/fut_ranking_gold_png.png",
   "original": {
@@ -450673,7 +451168,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/sinn_ranking_foil_png.png",
   "original": {
@@ -450712,7 +451212,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/sinn_ranking_holo_png.png",
   "original": {
@@ -450751,7 +451256,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/sinn_ranking_gold_png.png",
   "original": {
@@ -451186,7 +451696,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/gaim_ranking_foil_png.png",
   "original": {
@@ -451225,7 +451740,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/gaim_ranking_holo_png.png",
   "original": {
@@ -451264,7 +451784,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/gaim_ranking_gold_png.png",
   "original": {
@@ -451567,7 +452092,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/thun_ranking_foil_png.png",
   "original": {
@@ -451606,7 +452136,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/thun_ranking_holo_png.png",
   "original": {
@@ -451645,7 +452180,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/cologne2026/thun_ranking_gold_png.png",
   "original": {
@@ -457933,7 +458473,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -457978,7 +458523,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -458023,7 +458573,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -458068,7 +458623,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1012530125,
    "name": "lauNX",
@@ -458113,7 +458673,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1012530125,
    "name": "lauNX",
@@ -458158,7 +458723,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1012530125,
    "name": "lauNX",
@@ -458203,7 +458773,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -458248,7 +458823,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -458293,7 +458873,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -458338,7 +458923,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -458383,7 +458973,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -458428,7 +459023,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -458473,7 +459073,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -458518,7 +459123,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -458563,7 +459173,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -469108,7 +469723,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 73173022,
    "name": "beastik",
@@ -469153,7 +469773,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 73173022,
    "name": "beastik",
@@ -469198,7 +469823,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 73173022,
    "name": "beastik",
@@ -469243,7 +469873,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 209294569,
    "name": "SHOCK",
@@ -469288,7 +469923,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 209294569,
    "name": "SHOCK",
@@ -469333,7 +469973,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 209294569,
    "name": "SHOCK",
@@ -469378,7 +470023,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 389955370,
    "name": "MoDo",
@@ -469423,7 +470073,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 389955370,
    "name": "MoDo",
@@ -469468,7 +470123,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 389955370,
    "name": "MoDo",
@@ -469513,7 +470173,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 292476348,
    "name": "kisserek",
@@ -469558,7 +470223,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 292476348,
    "name": "kisserek",
@@ -469603,7 +470273,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 292476348,
    "name": "kisserek",
@@ -469648,7 +470323,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 344171388,
    "name": "stressarN",
@@ -469693,7 +470373,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 344171388,
    "name": "stressarN",
@@ -469738,7 +470423,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 147,
+   "tag": "SINN",
+   "geo": null,
+   "name": "SINNERS"
+  },
   "player": {
    "id": 344171388,
    "name": "stressarN",
@@ -472033,7 +472723,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 57761535,
    "name": "HEN1",
@@ -472078,7 +472773,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 57761535,
    "name": "HEN1",
@@ -472123,7 +472823,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 57761535,
    "name": "HEN1",
@@ -472168,7 +472873,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 22765766,
    "name": "felps",
@@ -472213,7 +472923,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 22765766,
    "name": "felps",
@@ -472258,7 +472973,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 22765766,
    "name": "felps",
@@ -472303,7 +473023,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 76618432,
    "name": "NEKiZ",
@@ -472348,7 +473073,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 76618432,
    "name": "NEKiZ",
@@ -472393,7 +473123,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 76618432,
    "name": "NEKiZ",
@@ -472438,7 +473173,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 46114258,
    "name": "luken",
@@ -472483,7 +473223,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 46114258,
    "name": "luken",
@@ -472528,7 +473273,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 46114258,
    "name": "luken",
@@ -472573,7 +473323,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 94554756,
    "name": "JOTA",
@@ -472618,7 +473373,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 94554756,
    "name": "JOTA",
@@ -472663,7 +473423,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 146,
+   "tag": "GAIM",
+   "geo": null,
+   "name": "Gaimin Gladiators"
+  },
   "player": {
    "id": 94554756,
    "name": "JOTA",
@@ -474208,7 +474973,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 101535513,
    "name": "dexter",
@@ -474253,7 +475023,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 101535513,
    "name": "dexter",
@@ -474298,7 +475073,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 101535513,
    "name": "dexter",
@@ -474343,7 +475123,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 112055988,
    "name": "Liazz",
@@ -474388,7 +475173,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 112055988,
    "name": "Liazz",
@@ -474433,7 +475223,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 112055988,
    "name": "Liazz",
@@ -474478,7 +475273,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 138080982,
    "name": "aliStair",
@@ -474523,7 +475323,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 138080982,
    "name": "aliStair",
@@ -474568,7 +475373,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 138080982,
    "name": "aliStair",
@@ -474613,7 +475423,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -474658,7 +475473,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -474703,7 +475523,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -474748,7 +475573,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 203514302,
    "name": "TjP",
@@ -474793,7 +475623,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 203514302,
    "name": "TjP",
@@ -474838,7 +475673,12 @@
    "id": 26,
    "name": "IEM Cologne 2026"
   },
-  "team": null,
+  "team": {
+   "id": 148,
+   "tag": "THUN",
+   "geo": null,
+   "name": "THUNDERdOWNUNDER"
+  },
   "player": {
    "id": 203514302,
    "name": "TjP",
@@ -476513,7 +477353,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/bbt_png.png",
   "original": {
@@ -476552,7 +477397,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/bbt_foil_png.png",
   "original": {
@@ -476591,7 +477441,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/bbt_holo_png.png",
   "original": {
@@ -476630,7 +477485,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/bbt_gold_png.png",
   "original": {
@@ -476845,7 +477705,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/fut_png.png",
   "original": {
@@ -476884,7 +477749,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/fut_foil_png.png",
   "original": {
@@ -476923,7 +477793,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/fut_holo_png.png",
   "original": {
@@ -476962,7 +477837,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/fut_gold_png.png",
   "original": {
@@ -477529,7 +478409,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/one_png.png",
   "original": {
@@ -477568,7 +478453,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/one_foil_png.png",
   "original": {
@@ -477607,7 +478497,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/one_holo_png.png",
   "original": {
@@ -477646,7 +478541,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/one_gold_png.png",
   "original": {
@@ -478389,7 +479289,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/pvis_png.png",
   "original": {
@@ -478428,7 +479333,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/pvis_foil_png.png",
   "original": {
@@ -478467,7 +479377,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/pvis_holo_png.png",
   "original": {
@@ -478506,7 +479421,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/pvis_gold_png.png",
   "original": {
@@ -479953,7 +480873,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/dend_png.png",
   "original": {
@@ -479992,7 +480917,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/dend_foil_png.png",
   "original": {
@@ -480031,7 +480961,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/dend_holo_png.png",
   "original": {
@@ -480070,7 +481005,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/dend_gold_png.png",
   "original": {
@@ -480461,7 +481401,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/gosh_png.png",
   "original": {
@@ -480500,7 +481445,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/gosh_foil_png.png",
   "original": {
@@ -480539,7 +481489,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/gosh_holo_png.png",
   "original": {
@@ -480578,7 +481533,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": null,
   "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/gosh_gold_png.png",
   "original": {
@@ -486301,7 +487261,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 185941338,
    "name": "Boombl4",
@@ -486346,7 +487311,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 185941338,
    "name": "Boombl4",
@@ -486391,7 +487361,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 185941338,
    "name": "Boombl4",
@@ -486436,7 +487411,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 185941338,
    "name": "Boombl4",
@@ -486481,7 +487461,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 899162551,
    "name": "d1Ledez",
@@ -486526,7 +487511,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 899162551,
    "name": "d1Ledez",
@@ -486571,7 +487561,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 899162551,
    "name": "d1Ledez",
@@ -486616,7 +487611,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 899162551,
    "name": "d1Ledez",
@@ -486661,7 +487661,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 411757486,
    "name": "Magnojez",
@@ -486706,7 +487711,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 411757486,
    "name": "Magnojez",
@@ -486751,7 +487761,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 411757486,
    "name": "Magnojez",
@@ -486796,7 +487811,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 411757486,
    "name": "Magnojez",
@@ -486841,7 +487861,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 207519341,
    "name": "S1ren",
@@ -486886,7 +487911,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 207519341,
    "name": "S1ren",
@@ -486931,7 +487961,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 207519341,
    "name": "S1ren",
@@ -486976,7 +488011,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 207519341,
    "name": "S1ren",
@@ -487021,7 +488061,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 99348674,
    "name": "zorte",
@@ -487066,7 +488111,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 99348674,
    "name": "zorte",
@@ -487111,7 +488161,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 99348674,
    "name": "zorte",
@@ -487156,7 +488211,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 152,
+   "tag": "BBT",
+   "geo": null,
+   "name": "BB Team"
+  },
   "player": {
    "id": 99348674,
    "name": "zorte",
@@ -488201,7 +489261,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -488246,7 +489311,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -488291,7 +489361,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -488336,7 +489411,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1353702531,
    "name": "cmtry",
@@ -488381,7 +489461,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -488426,7 +489511,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -488471,7 +489561,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -488516,7 +489611,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 915367451,
    "name": "dem0n",
@@ -488561,7 +489661,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -488606,7 +489711,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -488651,7 +489761,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -488696,7 +489811,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1140460110,
    "name": "dziugss",
@@ -488741,7 +489861,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -488786,7 +489911,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -488831,7 +489961,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -488876,7 +490011,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 1031012697,
    "name": "Krabeni",
@@ -488921,7 +490061,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 217943381,
    "name": "xfl0ud",
@@ -488966,7 +490111,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 217943381,
    "name": "xfl0ud",
@@ -489011,7 +490161,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 217943381,
    "name": "xfl0ud",
@@ -489056,7 +490211,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 145,
+   "tag": "FUT",
+   "geo": null,
+   "name": "FUT"
+  },
   "player": {
    "id": 217943381,
    "name": "xfl0ud",
@@ -492101,7 +493261,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 196512686,
    "name": "ArtFr0st",
@@ -492146,7 +493311,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 196512686,
    "name": "ArtFr0st",
@@ -492191,7 +493361,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 196512686,
    "name": "ArtFr0st",
@@ -492236,7 +493411,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 196512686,
    "name": "ArtFr0st",
@@ -492281,7 +493461,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 85167576,
    "name": "Ax1Le",
@@ -492326,7 +493511,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 85167576,
    "name": "Ax1Le",
@@ -492371,7 +493561,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 85167576,
    "name": "Ax1Le",
@@ -492416,7 +493611,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 85167576,
    "name": "Ax1Le",
@@ -492461,7 +493661,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 293404789,
    "name": "BELCHONOKK",
@@ -492506,7 +493711,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 293404789,
    "name": "BELCHONOKK",
@@ -492551,7 +493761,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 293404789,
    "name": "BELCHONOKK",
@@ -492596,7 +493811,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 293404789,
    "name": "BELCHONOKK",
@@ -492641,7 +493861,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 119848818,
    "name": "fame",
@@ -492686,7 +493911,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 119848818,
    "name": "fame",
@@ -492731,7 +493961,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 119848818,
    "name": "fame",
@@ -492776,7 +494011,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 119848818,
    "name": "fame",
@@ -492821,7 +494061,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 99448400,
    "name": "nafany",
@@ -492866,7 +494111,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 99448400,
    "name": "nafany",
@@ -492911,7 +494161,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 99448400,
    "name": "nafany",
@@ -492956,7 +494211,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 149,
+   "tag": "ONE",
+   "geo": null,
+   "name": "The One"
+  },
   "player": {
    "id": 99448400,
    "name": "nafany",
@@ -497001,7 +498261,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 35551773,
    "name": "FL1T",
@@ -497046,7 +498311,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 35551773,
    "name": "FL1T",
@@ -497091,7 +498361,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 35551773,
    "name": "FL1T",
@@ -497136,7 +498411,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 35551773,
    "name": "FL1T",
@@ -497181,7 +498461,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 68027030,
    "name": "Hobbit",
@@ -497226,7 +498511,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 68027030,
    "name": "Hobbit",
@@ -497271,7 +498561,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 68027030,
    "name": "Hobbit",
@@ -497316,7 +498611,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 68027030,
    "name": "Hobbit",
@@ -497361,7 +498661,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 75859856,
    "name": "Jame",
@@ -497406,7 +498711,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 75859856,
    "name": "Jame",
@@ -497451,7 +498761,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 75859856,
    "name": "Jame",
@@ -497496,7 +498811,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 75859856,
    "name": "Jame",
@@ -497541,7 +498861,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 181006324,
    "name": "xiELO",
@@ -497586,7 +498911,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 181006324,
    "name": "xiELO",
@@ -497631,7 +498961,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 181006324,
    "name": "xiELO",
@@ -497676,7 +499011,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 181006324,
    "name": "xiELO",
@@ -497721,7 +499061,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 250361011,
    "name": "zweih",
@@ -497766,7 +499111,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 250361011,
    "name": "zweih",
@@ -497811,7 +499161,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 250361011,
    "name": "zweih",
@@ -497856,7 +499211,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 153,
+   "tag": "PVIS",
+   "geo": null,
+   "name": "PVISION"
+  },
   "player": {
    "id": 250361011,
    "name": "zweih",
@@ -505901,7 +507261,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 135630812,
    "name": "doc",
@@ -505946,7 +507311,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 135630812,
    "name": "doc",
@@ -505991,7 +507361,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 135630812,
    "name": "doc",
@@ -506036,7 +507411,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 135630812,
    "name": "doc",
@@ -506081,7 +507461,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 174962930,
    "name": "gafolo",
@@ -506126,7 +507511,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 174962930,
    "name": "gafolo",
@@ -506171,7 +507561,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 174962930,
    "name": "gafolo",
@@ -506216,7 +507611,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 174962930,
    "name": "gafolo",
@@ -506261,7 +507661,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 849196548,
    "name": "koala",
@@ -506306,7 +507711,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 849196548,
    "name": "koala",
@@ -506351,7 +507761,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 849196548,
    "name": "koala",
@@ -506396,7 +507811,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 849196548,
    "name": "koala",
@@ -506441,7 +507861,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 1070706470,
    "name": "maxxkor",
@@ -506486,7 +507911,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 1070706470,
    "name": "maxxkor",
@@ -506531,7 +507961,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 1070706470,
    "name": "maxxkor",
@@ -506576,7 +508011,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 1070706470,
    "name": "maxxkor",
@@ -506621,7 +508061,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 347468740,
    "name": "rdnzao",
@@ -506666,7 +508111,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 347468740,
    "name": "rdnzao",
@@ -506711,7 +508161,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 347468740,
    "name": "rdnzao",
@@ -506756,7 +508211,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 151,
+   "tag": "DEND",
+   "geo": null,
+   "name": "DENDELE"
+  },
   "player": {
    "id": 347468740,
    "name": "rdnzao",
@@ -508801,7 +510261,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -508846,7 +510311,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -508891,7 +510361,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -508936,7 +510411,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 68391216,
    "name": "asap",
@@ -508981,7 +510461,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 23690923,
    "name": "Magisk",
@@ -509026,7 +510511,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 23690923,
    "name": "Magisk",
@@ -509071,7 +510561,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 23690923,
    "name": "Magisk",
@@ -509116,7 +510611,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 23690923,
    "name": "Magisk",
@@ -509161,7 +510661,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 878556854,
    "name": "mzinho",
@@ -509206,7 +510711,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 878556854,
    "name": "mzinho",
@@ -509251,7 +510761,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 878556854,
    "name": "mzinho",
@@ -509296,7 +510811,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 878556854,
    "name": "mzinho",
@@ -509341,7 +510861,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 73936547,
    "name": "s1mple",
@@ -509386,7 +510911,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 73936547,
    "name": "s1mple",
@@ -509431,7 +510961,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 73936547,
    "name": "s1mple",
@@ -509476,7 +511011,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 73936547,
    "name": "s1mple",
@@ -509521,7 +511061,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 960454289,
    "name": "Senzu",
@@ -509566,7 +511111,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 960454289,
    "name": "Senzu",
@@ -509611,7 +511161,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 960454289,
    "name": "Senzu",
@@ -509656,7 +511211,12 @@
    "id": 27,
    "name": "PGL Singapore 2026"
   },
-  "team": null,
+  "team": {
+   "id": 150,
+   "tag": "GOSH",
+   "geo": null,
+   "name": "GOSH"
+  },
   "player": {
    "id": 960454289,
    "name": "Senzu",
@@ -512668,6 +514228,1006 @@
   "original": {
    "name": "singapore2026_signature_z4kr_gold",
    "image_inventory": "econ/stickers/singapore2026/sig_z4kr_gold"
+  }
+ },
+ {
+  "id": "sticker-12711",
+  "name": "Sticker | FalleN (Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This sticker was autographed by professional player Gabriel Toledo playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12711",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | FalleN (Champion) | Singapore 2026",
+  "effect": "Other",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 424467,
+   "name": "FalleN",
+   "code": "fallen",
+   "dob": "1991-05-30",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_png.png",
+  "original": {
+   "name": "singapore2026_signature_fallen_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_fallen_champion"
+  }
+ },
+ {
+  "id": "sticker-12712",
+  "name": "Sticker | FalleN (Foil, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This foil sticker was autographed by professional player Gabriel Toledo playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12712",
+  "rarity": {
+   "id": "rarity_mythical",
+   "name": "Remarkable",
+   "color": "#8847ff"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | FalleN (Foil, Champion) | Singapore 2026",
+  "effect": "Foil",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 424467,
+   "name": "FalleN",
+   "code": "fallen",
+   "dob": "1991-05-30",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_foil_png.png",
+  "original": {
+   "name": "singapore2026_signature_fallen_foil_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_fallen_champion_foil"
+  }
+ },
+ {
+  "id": "sticker-12713",
+  "name": "Sticker | FalleN (Holo, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This holographic sticker was autographed by professional player Gabriel Toledo playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12713",
+  "rarity": {
+   "id": "rarity_legendary",
+   "name": "Exotic",
+   "color": "#d32ce6"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | FalleN (Holo, Champion) | Singapore 2026",
+  "effect": "Holo",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 424467,
+   "name": "FalleN",
+   "code": "fallen",
+   "dob": "1991-05-30",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_holo_png.png",
+  "original": {
+   "name": "singapore2026_signature_fallen_holo_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_fallen_champion_holo"
+  }
+ },
+ {
+  "id": "sticker-12714",
+  "name": "Sticker | FalleN (Gold, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This gold sticker was autographed by professional player Gabriel Toledo playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12714",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | FalleN (Gold, Champion) | Singapore 2026",
+  "effect": "Gold",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 424467,
+   "name": "FalleN",
+   "code": "fallen",
+   "dob": "1991-05-30",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_gold_png.png",
+  "original": {
+   "name": "singapore2026_signature_fallen_gold_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_fallen_champion_gold"
+  }
+ },
+ {
+  "id": "sticker-12715",
+  "name": "Sticker | KSCERATO (Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This sticker was autographed by professional player Kaike Cerato playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12715",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | KSCERATO (Champion) | Singapore 2026",
+  "effect": "Other",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 98234764,
+   "name": "KSCERATO",
+   "code": "kscerato",
+   "dob": "1999-09-12",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_png.png",
+  "original": {
+   "name": "singapore2026_signature_kscerato_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_kscerato_champion"
+  }
+ },
+ {
+  "id": "sticker-12716",
+  "name": "Sticker | KSCERATO (Foil, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This foil sticker was autographed by professional player Kaike Cerato playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12716",
+  "rarity": {
+   "id": "rarity_mythical",
+   "name": "Remarkable",
+   "color": "#8847ff"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | KSCERATO (Foil, Champion) | Singapore 2026",
+  "effect": "Foil",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 98234764,
+   "name": "KSCERATO",
+   "code": "kscerato",
+   "dob": "1999-09-12",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_foil_png.png",
+  "original": {
+   "name": "singapore2026_signature_kscerato_foil_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_kscerato_champion_foil"
+  }
+ },
+ {
+  "id": "sticker-12717",
+  "name": "Sticker | KSCERATO (Holo, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This holographic sticker was autographed by professional player Kaike Cerato playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12717",
+  "rarity": {
+   "id": "rarity_legendary",
+   "name": "Exotic",
+   "color": "#d32ce6"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | KSCERATO (Holo, Champion) | Singapore 2026",
+  "effect": "Holo",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 98234764,
+   "name": "KSCERATO",
+   "code": "kscerato",
+   "dob": "1999-09-12",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_holo_png.png",
+  "original": {
+   "name": "singapore2026_signature_kscerato_holo_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_kscerato_champion_holo"
+  }
+ },
+ {
+  "id": "sticker-12718",
+  "name": "Sticker | KSCERATO (Gold, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This gold sticker was autographed by professional player Kaike Cerato playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12718",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | KSCERATO (Gold, Champion) | Singapore 2026",
+  "effect": "Gold",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 98234764,
+   "name": "KSCERATO",
+   "code": "kscerato",
+   "dob": "1999-09-12",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_gold_png.png",
+  "original": {
+   "name": "singapore2026_signature_kscerato_gold_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_kscerato_champion_gold"
+  }
+ },
+ {
+  "id": "sticker-12719",
+  "name": "Sticker | molodoy (Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This sticker was autographed by professional player Golubenko Danil playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12719",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | molodoy (Champion) | Singapore 2026",
+  "effect": "Other",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 240716562,
+   "name": "molodoy",
+   "code": "molodoy",
+   "dob": "1970-01-01",
+   "geo": "WORLD"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_png.png",
+  "original": {
+   "name": "singapore2026_signature_molodoy_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_molodoy_champion"
+  }
+ },
+ {
+  "id": "sticker-12720",
+  "name": "Sticker | molodoy (Foil, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This foil sticker was autographed by professional player Golubenko Danil playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12720",
+  "rarity": {
+   "id": "rarity_mythical",
+   "name": "Remarkable",
+   "color": "#8847ff"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | molodoy (Foil, Champion) | Singapore 2026",
+  "effect": "Foil",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 240716562,
+   "name": "molodoy",
+   "code": "molodoy",
+   "dob": "1970-01-01",
+   "geo": "WORLD"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_foil_png.png",
+  "original": {
+   "name": "singapore2026_signature_molodoy_foil_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_molodoy_champion_foil"
+  }
+ },
+ {
+  "id": "sticker-12721",
+  "name": "Sticker | molodoy (Holo, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This holographic sticker was autographed by professional player Golubenko Danil playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12721",
+  "rarity": {
+   "id": "rarity_legendary",
+   "name": "Exotic",
+   "color": "#d32ce6"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | molodoy (Holo, Champion) | Singapore 2026",
+  "effect": "Holo",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 240716562,
+   "name": "molodoy",
+   "code": "molodoy",
+   "dob": "1970-01-01",
+   "geo": "WORLD"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_holo_png.png",
+  "original": {
+   "name": "singapore2026_signature_molodoy_holo_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_molodoy_champion_holo"
+  }
+ },
+ {
+  "id": "sticker-12722",
+  "name": "Sticker | molodoy (Gold, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This gold sticker was autographed by professional player Golubenko Danil playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12722",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | molodoy (Gold, Champion) | Singapore 2026",
+  "effect": "Gold",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 240716562,
+   "name": "molodoy",
+   "code": "molodoy",
+   "dob": "1970-01-01",
+   "geo": "WORLD"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_gold_png.png",
+  "original": {
+   "name": "singapore2026_signature_molodoy_gold_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_molodoy_champion_gold"
+  }
+ },
+ {
+  "id": "sticker-12723",
+  "name": "Sticker | YEKINDAR (Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This sticker was autographed by professional player Mareks Galinskis playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12723",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | YEKINDAR (Champion) | Singapore 2026",
+  "effect": "Other",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 174136197,
+   "name": "YEKINDAR",
+   "code": "yekindar",
+   "dob": "1999-10-04",
+   "geo": "LV"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_png.png",
+  "original": {
+   "name": "singapore2026_signature_yekindar_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_yekindar_champion"
+  }
+ },
+ {
+  "id": "sticker-12724",
+  "name": "Sticker | YEKINDAR (Foil, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This foil sticker was autographed by professional player Mareks Galinskis playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12724",
+  "rarity": {
+   "id": "rarity_mythical",
+   "name": "Remarkable",
+   "color": "#8847ff"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | YEKINDAR (Foil, Champion) | Singapore 2026",
+  "effect": "Foil",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 174136197,
+   "name": "YEKINDAR",
+   "code": "yekindar",
+   "dob": "1999-10-04",
+   "geo": "LV"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_foil_png.png",
+  "original": {
+   "name": "singapore2026_signature_yekindar_foil_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_yekindar_champion_foil"
+  }
+ },
+ {
+  "id": "sticker-12725",
+  "name": "Sticker | YEKINDAR (Holo, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This holographic sticker was autographed by professional player Mareks Galinskis playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12725",
+  "rarity": {
+   "id": "rarity_legendary",
+   "name": "Exotic",
+   "color": "#d32ce6"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | YEKINDAR (Holo, Champion) | Singapore 2026",
+  "effect": "Holo",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 174136197,
+   "name": "YEKINDAR",
+   "code": "yekindar",
+   "dob": "1999-10-04",
+   "geo": "LV"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_holo_png.png",
+  "original": {
+   "name": "singapore2026_signature_yekindar_holo_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_yekindar_champion_holo"
+  }
+ },
+ {
+  "id": "sticker-12726",
+  "name": "Sticker | YEKINDAR (Gold, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This gold sticker was autographed by professional player Mareks Galinskis playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12726",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | YEKINDAR (Gold, Champion) | Singapore 2026",
+  "effect": "Gold",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 174136197,
+   "name": "YEKINDAR",
+   "code": "yekindar",
+   "dob": "1999-10-04",
+   "geo": "LV"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_gold_png.png",
+  "original": {
+   "name": "singapore2026_signature_yekindar_gold_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_yekindar_champion_gold"
+  }
+ },
+ {
+  "id": "sticker-12727",
+  "name": "Sticker | yuurih (Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This sticker was autographed by professional player Yuri Boian playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12727",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | yuurih (Champion) | Singapore 2026",
+  "effect": "Other",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 204704832,
+   "name": "yuurih",
+   "code": "yuurih",
+   "dob": "1999-12-22",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_png.png",
+  "original": {
+   "name": "singapore2026_signature_yuurih_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_yuurih_champion"
+  }
+ },
+ {
+  "id": "sticker-12728",
+  "name": "Sticker | yuurih (Foil, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This foil sticker was autographed by professional player Yuri Boian playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12728",
+  "rarity": {
+   "id": "rarity_mythical",
+   "name": "Remarkable",
+   "color": "#8847ff"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | yuurih (Foil, Champion) | Singapore 2026",
+  "effect": "Foil",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 204704832,
+   "name": "yuurih",
+   "code": "yuurih",
+   "dob": "1999-12-22",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_foil_png.png",
+  "original": {
+   "name": "singapore2026_signature_yuurih_foil_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_yuurih_champion_foil"
+  }
+ },
+ {
+  "id": "sticker-12729",
+  "name": "Sticker | yuurih (Holo, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This holographic sticker was autographed by professional player Yuri Boian playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12729",
+  "rarity": {
+   "id": "rarity_legendary",
+   "name": "Exotic",
+   "color": "#d32ce6"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | yuurih (Holo, Champion) | Singapore 2026",
+  "effect": "Holo",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 204704832,
+   "name": "yuurih",
+   "code": "yuurih",
+   "dob": "1999-12-22",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_holo_png.png",
+  "original": {
+   "name": "singapore2026_signature_yuurih_holo_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_yuurih_champion_holo"
+  }
+ },
+ {
+  "id": "sticker-12730",
+  "name": "Sticker | yuurih (Gold, Champion) | Singapore 2026",
+  "description": "<span style='color:#ffd700;'>This item commemorates the PGL Singapore 2026 CS2 Major Championship.</span><br/><br/> This sticker can be applied to any weapon you own and can be scraped to look more worn. You can scrape the same sticker multiple times, making it a bit more worn each time, until it is removed from the weapon.<br><br>This gold sticker was autographed by professional player Yuri Boian playing for FURIA, Champion at the PGL Singapore 2026 CS2 Major Championship.",
+  "def_index": "12730",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "special_notes": null,
+  "crates": [
+   {
+    "id": "crate-5418",
+    "name": "Singapore 2026 Autograph Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   },
+   {
+    "id": "crate-5425",
+    "name": "Singapore 2026 Sticker Capsule",
+    "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png"
+   }
+  ],
+  "collections": [],
+  "type": "Autograph",
+  "market_hash_name": "Sticker | yuurih (Gold, Champion) | Singapore 2026",
+  "effect": "Gold",
+  "tournament": {
+   "id": 27,
+   "name": "PGL Singapore 2026"
+  },
+  "team": {
+   "id": 85,
+   "tag": "FURI",
+   "geo": "US",
+   "name": "FURIA"
+  },
+  "player": {
+   "id": 204704832,
+   "name": "yuurih",
+   "code": "yuurih",
+   "dob": "1999-12-22",
+   "geo": "BR"
+  },
+  "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_gold_png.png",
+  "original": {
+   "name": "singapore2026_signature_yuurih_gold_champion",
+   "image_inventory": "econ/stickers/singapore2026/sig_yuurih_champion_gold"
   }
  }
 ]

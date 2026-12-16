@@ -207012,6 +207012,56 @@
     "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_z4kr_png.png"
    },
    {
+    "id": "sticker-12711",
+    "name": "FalleN (Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_rare",
+     "name": "High Grade",
+     "color": "#4b69ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_png.png"
+   },
+   {
+    "id": "sticker-12715",
+    "name": "KSCERATO (Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_rare",
+     "name": "High Grade",
+     "color": "#4b69ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_png.png"
+   },
+   {
+    "id": "sticker-12719",
+    "name": "molodoy (Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_rare",
+     "name": "High Grade",
+     "color": "#4b69ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_png.png"
+   },
+   {
+    "id": "sticker-12723",
+    "name": "YEKINDAR (Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_rare",
+     "name": "High Grade",
+     "color": "#4b69ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_png.png"
+   },
+   {
+    "id": "sticker-12727",
+    "name": "yuurih (Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_rare",
+     "name": "High Grade",
+     "color": "#4b69ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_png.png"
+   },
+   {
     "id": "sticker-11980",
     "name": "PR (Foil) | Singapore 2026",
     "rarity": {
@@ -208610,6 +208660,56 @@
      "color": "#8847ff"
     },
     "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_z4kr_foil_png.png"
+   },
+   {
+    "id": "sticker-12712",
+    "name": "FalleN (Foil, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_mythical",
+     "name": "Remarkable",
+     "color": "#8847ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_foil_png.png"
+   },
+   {
+    "id": "sticker-12716",
+    "name": "KSCERATO (Foil, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_mythical",
+     "name": "Remarkable",
+     "color": "#8847ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_foil_png.png"
+   },
+   {
+    "id": "sticker-12720",
+    "name": "molodoy (Foil, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_mythical",
+     "name": "Remarkable",
+     "color": "#8847ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_foil_png.png"
+   },
+   {
+    "id": "sticker-12724",
+    "name": "YEKINDAR (Foil, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_mythical",
+     "name": "Remarkable",
+     "color": "#8847ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_foil_png.png"
+   },
+   {
+    "id": "sticker-12728",
+    "name": "yuurih (Foil, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_mythical",
+     "name": "Remarkable",
+     "color": "#8847ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_foil_png.png"
    },
    {
     "id": "sticker-11981",
@@ -210212,6 +210312,56 @@
     "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_z4kr_holo_png.png"
    },
    {
+    "id": "sticker-12713",
+    "name": "FalleN (Holo, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_legendary",
+     "name": "Exotic",
+     "color": "#d32ce6"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_holo_png.png"
+   },
+   {
+    "id": "sticker-12717",
+    "name": "KSCERATO (Holo, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_legendary",
+     "name": "Exotic",
+     "color": "#d32ce6"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_holo_png.png"
+   },
+   {
+    "id": "sticker-12721",
+    "name": "molodoy (Holo, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_legendary",
+     "name": "Exotic",
+     "color": "#d32ce6"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_holo_png.png"
+   },
+   {
+    "id": "sticker-12725",
+    "name": "YEKINDAR (Holo, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_legendary",
+     "name": "Exotic",
+     "color": "#d32ce6"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_holo_png.png"
+   },
+   {
+    "id": "sticker-12729",
+    "name": "yuurih (Holo, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_legendary",
+     "name": "Exotic",
+     "color": "#d32ce6"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_holo_png.png"
+   },
+   {
     "id": "sticker-11982",
     "name": "PR (Gold) | Singapore 2026",
     "rarity": {
@@ -211810,6 +211960,56 @@
      "color": "#eb4b4b"
     },
     "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_z4kr_gold_png.png"
+   },
+   {
+    "id": "sticker-12714",
+    "name": "FalleN (Gold, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_ancient",
+     "name": "Extraordinary",
+     "color": "#eb4b4b"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_gold_png.png"
+   },
+   {
+    "id": "sticker-12718",
+    "name": "KSCERATO (Gold, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_ancient",
+     "name": "Extraordinary",
+     "color": "#eb4b4b"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_gold_png.png"
+   },
+   {
+    "id": "sticker-12722",
+    "name": "molodoy (Gold, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_ancient",
+     "name": "Extraordinary",
+     "color": "#eb4b4b"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_gold_png.png"
+   },
+   {
+    "id": "sticker-12726",
+    "name": "YEKINDAR (Gold, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_ancient",
+     "name": "Extraordinary",
+     "color": "#eb4b4b"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_gold_png.png"
+   },
+   {
+    "id": "sticker-12730",
+    "name": "yuurih (Gold, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_ancient",
+     "name": "Extraordinary",
+     "color": "#eb4b4b"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_gold_png.png"
    }
   ],
   "contains_rare": [],
@@ -211837,6 +212037,232 @@
    "color": "#b0c3d9"
   },
   "contains": [],
+  "contains_rare": [],
+  "special_notes": null,
+  "market_hash_name": "Singapore 2026 Sticker Capsule",
+  "rental": false,
+  "image": "https://cdn.cs2c.app/images/econ/tournaments/major_credits_png.png",
+  "model_player": null,
+  "loot_list": null,
+  "original": {
+   "item_name": "#CSGO_crate_sticker_pack_singapore2026_all",
+   "image_inventory": "econ/tournaments/major_credits"
+  }
+ },
+ {
+  "id": "crate-5425",
+  "name": "Singapore 2026 Sticker Capsule",
+  "description": null,
+  "def_index": "5425",
+  "type": "Sticker Capsule",
+  "first_sale_date": null,
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Base Grade",
+   "color": "#b0c3d9"
+  },
+  "contains": [
+   {
+    "id": "sticker-12711",
+    "name": "FalleN (Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_rare",
+     "name": "High Grade",
+     "color": "#4b69ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_png.png"
+   },
+   {
+    "id": "sticker-12715",
+    "name": "KSCERATO (Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_rare",
+     "name": "High Grade",
+     "color": "#4b69ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_png.png"
+   },
+   {
+    "id": "sticker-12719",
+    "name": "molodoy (Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_rare",
+     "name": "High Grade",
+     "color": "#4b69ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_png.png"
+   },
+   {
+    "id": "sticker-12723",
+    "name": "YEKINDAR (Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_rare",
+     "name": "High Grade",
+     "color": "#4b69ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_png.png"
+   },
+   {
+    "id": "sticker-12727",
+    "name": "yuurih (Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_rare",
+     "name": "High Grade",
+     "color": "#4b69ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_png.png"
+   },
+   {
+    "id": "sticker-12712",
+    "name": "FalleN (Foil, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_mythical",
+     "name": "Remarkable",
+     "color": "#8847ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_foil_png.png"
+   },
+   {
+    "id": "sticker-12716",
+    "name": "KSCERATO (Foil, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_mythical",
+     "name": "Remarkable",
+     "color": "#8847ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_foil_png.png"
+   },
+   {
+    "id": "sticker-12720",
+    "name": "molodoy (Foil, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_mythical",
+     "name": "Remarkable",
+     "color": "#8847ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_foil_png.png"
+   },
+   {
+    "id": "sticker-12724",
+    "name": "YEKINDAR (Foil, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_mythical",
+     "name": "Remarkable",
+     "color": "#8847ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_foil_png.png"
+   },
+   {
+    "id": "sticker-12728",
+    "name": "yuurih (Foil, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_mythical",
+     "name": "Remarkable",
+     "color": "#8847ff"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_foil_png.png"
+   },
+   {
+    "id": "sticker-12713",
+    "name": "FalleN (Holo, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_legendary",
+     "name": "Exotic",
+     "color": "#d32ce6"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_holo_png.png"
+   },
+   {
+    "id": "sticker-12717",
+    "name": "KSCERATO (Holo, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_legendary",
+     "name": "Exotic",
+     "color": "#d32ce6"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_holo_png.png"
+   },
+   {
+    "id": "sticker-12721",
+    "name": "molodoy (Holo, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_legendary",
+     "name": "Exotic",
+     "color": "#d32ce6"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_holo_png.png"
+   },
+   {
+    "id": "sticker-12725",
+    "name": "YEKINDAR (Holo, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_legendary",
+     "name": "Exotic",
+     "color": "#d32ce6"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_holo_png.png"
+   },
+   {
+    "id": "sticker-12729",
+    "name": "yuurih (Holo, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_legendary",
+     "name": "Exotic",
+     "color": "#d32ce6"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_holo_png.png"
+   },
+   {
+    "id": "sticker-12714",
+    "name": "FalleN (Gold, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_ancient",
+     "name": "Extraordinary",
+     "color": "#eb4b4b"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_fallen_champion_gold_png.png"
+   },
+   {
+    "id": "sticker-12718",
+    "name": "KSCERATO (Gold, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_ancient",
+     "name": "Extraordinary",
+     "color": "#eb4b4b"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_kscerato_champion_gold_png.png"
+   },
+   {
+    "id": "sticker-12722",
+    "name": "molodoy (Gold, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_ancient",
+     "name": "Extraordinary",
+     "color": "#eb4b4b"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_molodoy_champion_gold_png.png"
+   },
+   {
+    "id": "sticker-12726",
+    "name": "YEKINDAR (Gold, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_ancient",
+     "name": "Extraordinary",
+     "color": "#eb4b4b"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yekindar_champion_gold_png.png"
+   },
+   {
+    "id": "sticker-12730",
+    "name": "yuurih (Gold, Champion) | Singapore 2026",
+    "rarity": {
+     "id": "rarity_ancient",
+     "name": "Extraordinary",
+     "color": "#eb4b4b"
+    },
+    "image": "https://cdn.cs2c.app/images/econ/stickers/singapore2026/sig_yuurih_champion_gold_png.png"
+   }
+  ],
   "contains_rare": [],
   "special_notes": null,
   "market_hash_name": "Singapore 2026 Sticker Capsule",

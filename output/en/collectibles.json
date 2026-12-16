@@ -9800,6 +9800,126 @@
   }
  },
  {
+  "id": "collectible-5182",
+  "name": "2027 Service Medal",
+  "description": "Awarded for outstanding service and achievement in 2027.",
+  "def_index": "5182",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Service Medal",
+  "genuine": false,
+  "premier_season": null,
+  "market_hash_name": null,
+  "image": "https://cdn.cs2c.app/images/econ/status_icons/service_medal_2027_lvl1_png.png",
+  "original": {
+   "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+   "image_inventory": "econ/status_icons/service_medal_2027_lvl1"
+  }
+ },
+ {
+  "id": "collectible-5183",
+  "name": "2027 Service Medal",
+  "description": "Awarded for outstanding service and achievement in 2027.",
+  "def_index": "5183",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Service Medal",
+  "genuine": false,
+  "premier_season": null,
+  "market_hash_name": null,
+  "image": "https://cdn.cs2c.app/images/econ/status_icons/service_medal_2027_lvl2_png.png",
+  "original": {
+   "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+   "image_inventory": "econ/status_icons/service_medal_2027_lvl2"
+  }
+ },
+ {
+  "id": "collectible-5184",
+  "name": "2027 Service Medal",
+  "description": "Awarded for outstanding service and achievement in 2027.",
+  "def_index": "5184",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Service Medal",
+  "genuine": false,
+  "premier_season": null,
+  "market_hash_name": null,
+  "image": "https://cdn.cs2c.app/images/econ/status_icons/service_medal_2027_lvl3_png.png",
+  "original": {
+   "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+   "image_inventory": "econ/status_icons/service_medal_2027_lvl3"
+  }
+ },
+ {
+  "id": "collectible-5185",
+  "name": "2027 Service Medal",
+  "description": "Awarded for outstanding service and achievement in 2027.",
+  "def_index": "5185",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Service Medal",
+  "genuine": false,
+  "premier_season": null,
+  "market_hash_name": null,
+  "image": "https://cdn.cs2c.app/images/econ/status_icons/service_medal_2027_lvl4_png.png",
+  "original": {
+   "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+   "image_inventory": "econ/status_icons/service_medal_2027_lvl4"
+  }
+ },
+ {
+  "id": "collectible-5186",
+  "name": "2027 Service Medal",
+  "description": "Awarded for outstanding service and achievement in 2027.",
+  "def_index": "5186",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Service Medal",
+  "genuine": false,
+  "premier_season": null,
+  "market_hash_name": null,
+  "image": "https://cdn.cs2c.app/images/econ/status_icons/service_medal_2027_lvl5_png.png",
+  "original": {
+   "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+   "image_inventory": "econ/status_icons/service_medal_2027_lvl5"
+  }
+ },
+ {
+  "id": "collectible-5187",
+  "name": "2027 Service Medal",
+  "description": "Awarded for outstanding service and achievement in 2027.",
+  "def_index": "5187",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Service Medal",
+  "genuine": false,
+  "premier_season": null,
+  "market_hash_name": null,
+  "image": "https://cdn.cs2c.app/images/econ/status_icons/service_medal_2027_lvl6_png.png",
+  "original": {
+   "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+   "image_inventory": "econ/status_icons/service_medal_2027_lvl6"
+  }
+ },
+ {
   "id": "collectible-5209",
   "name": "Budapest 2025 Viewer Pass",
   "description": "This is a sealed StarLadder Budapest 2025 CS2 Major Championship viewer pass. Once this pass is unsealed, it will provide you with the Budapest 2025 Coin tracking your progress throughout the event, full access to the Budapest 2025 Pick'Em Challenge, Steam.tv chat flairs, coin challenges, and with unlimited graffiti opportunities in-game for the duration of the event.\n\nUpgrade your Budapest 2025 Coin by completing coin challenges. Earn a Souvenir Token every time you upgrade your coin.\n\n50% of the proceeds from the sale of this pass support the participating organizations.",
